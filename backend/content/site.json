@@ -1,0 +1,26 @@
+{
+  "name": "Bijoy Kumar Roy",
+  "tagline": "Data Scientist & Rust Enthusiast",
+  "bio": [
+    "I build performant systems with Rust and decentralized applications on Solana. Passionate about low-level programming, from ring buffers and spinlocks to smart contracts and AMMs.",
+    "Currently a Data Scientist at Katonic.ai, exploring the intersection of systems programming and Web3 infrastructure."
+  ],
+  "email": null,
+  "social_links": [
+    {
+      "platform": "github",
+      "url": "https://github.com/Bijoy99roy",
+      "label": "GitHub"
+    },
+    {
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/in/bijoy-kumar-roy-4b0975189/",
+      "label": "LinkedIn"
+    },
+    {
+      "platform": "twitter",
+      "url": "https://twitter.com/kroy_3",
+      "label": "Twitter"
+    }
+  ]
+}

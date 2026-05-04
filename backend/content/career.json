@@ -1,0 +1,13 @@
+[
+  {
+    "role": "Data Scientist",
+    "company": "Katonic.ai",
+    "period": "2022 — Present",
+    "highlights": [
+      "Built an end-to-end MLOps platform for model training, deployment, and monitoring",
+      "Developed developer SDKs for ML, enabling seamless integration with the platform",
+      "Designed and built a GenAI platform from the ground up",
+      "Created a connector SDK for plugging external data sources into the platform"
+    ]
+  }
+]

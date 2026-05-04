@@ -1,0 +1,120 @@
+[
+  {
+    "id": "crowdfunding-dapp",
+    "title": "Crowdfunding dApp",
+    "description": "Decentralized crowdfunding application leveraging blockchain for transparent campaign management.",
+    "long_description": null,
+    "tech_stack": [
+      "TypeScript",
+      "Solana",
+      "Anchor"
+    ],
+    "live_url": "https://program-bijoy99roy-crowdfuning-dapp.onrender.com/",
+    "repo_url": "https://github.com/Bijoy99roy/crowdfunding-dApp",
+    "featured": true,
+    "order": 1
+  },
+  {
+    "id": "wallet-tracker",
+    "title": "Wallet Tracker",
+    "description": "A modern Solana wallet tracker that tracks transactions and incorporates analytics.",
+    "long_description": null,
+    "tech_stack": [
+      "TypeScript",
+      "Solana",
+      "React"
+    ],
+    "live_url": "https://wallettracker-2mnc.onrender.com",
+    "repo_url": "https://github.com/Bijoy99roy/WalletTracker",
+    "featured": true,
+    "order": 2
+  },
+  {
+    "id": "perfex",
+    "title": "Perfex",
+    "description": "A CLI program that allows users to chat with AI models and switch between them seamlessly.",
+    "long_description": null,
+    "tech_stack": [
+      "Rust",
+      "CLI"
+    ],
+    "live_url": null,
+    "repo_url": "https://github.com/Bijoy99roy/perfex",
+    "featured": true,
+    "order": 3
+  },
+  {
+    "id": "amm",
+    "title": "Constant Product AMM",
+    "description": "A simple implementation of a Constant Product Automated Market Maker, inspired by Raydium.",
+    "long_description": null,
+    "tech_stack": [
+      "Rust",
+      "Solana",
+      "Anchor"
+    ],
+    "live_url": null,
+    "repo_url": "https://github.com/Bijoy99roy/AMM",
+    "featured": true,
+    "order": 4
+  },
+  {
+    "id": "collaborative-canvas",
+    "title": "Collaborative Canvas",
+    "description": "Real-time multiplayer whiteboard using React, Yjs, and WebRTC for peer-to-peer collaboration.",
+    "long_description": null,
+    "tech_stack": [
+      "TypeScript",
+      "React",
+      "Yjs",
+      "WebRTC"
+    ],
+    "live_url": null,
+    "repo_url": "https://github.com/Bijoy99roy/colaborative-canvas",
+    "featured": true,
+    "order": 5
+  },
+  {
+    "id": "ring-buffer",
+    "title": "Ring Buffer",
+    "description": "A single producer, single consumer ring buffer implementation in Rust.",
+    "long_description": null,
+    "tech_stack": [
+      "Rust",
+      "Data Structures"
+    ],
+    "live_url": null,
+    "repo_url": "https://github.com/Bijoy99roy/RingBuffer",
+    "featured": false,
+    "order": 6
+  },
+  {
+    "id": "external-logger",
+    "title": "External Logger Service",
+    "description": "A Rust service for receiving external log messages and forwarding them to storage.",
+    "long_description": null,
+    "tech_stack": [
+      "Rust",
+      "Logging"
+    ],
+    "live_url": null,
+    "repo_url": "https://github.com/Bijoy99roy/external-logger-service",
+    "featured": false,
+    "order": 7
+  },
+  {
+    "id": "zander",
+    "title": "Zander",
+    "description": "On-chain news verification network for combating misinformation.",
+    "long_description": null,
+    "tech_stack": [
+      "Rust",
+      "Solana",
+      "Web3"
+    ],
+    "live_url": null,
+    "repo_url": "https://github.com/Bijoy99roy/zander",
+    "featured": false,
+    "order": 8
+  }
+]
